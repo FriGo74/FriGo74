@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm FriGoBar 👋</h1>
 
 <p align="center">
-  Builder working across <b>crypto trading automation</b>, <b>AI agents</b>, and <b>web apps</b>.<br/>
+  Builder working across <b>crypto trading automation</b>, <b>AI agents</b>, <b>web apps</b>, and <b>WordPress</b>.<br/>
   I turn messy real-world problems into small, sharp tools.
 </p>
 
@@ -12,6 +12,7 @@
 - 🤖 **Trading bots & market tooling** — Python automation for signals, prediction and execution
 - 🧠 **AI agents & automation** — LLM-driven workflows that do real work
 - 🌐 **Web apps & tools** — React / TypeScript front-ends and browser-based tools (e.g. a cabinet/CAD sketcher with live board-foot costing)
+- 🧩 **WordPress** — custom plugins & full website builds (Elementor), plus content automation
 
 ### 🛠️ Tech I reach for
 
@@ -24,6 +25,9 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Elementor](https://img.shields.io/badge/Elementor-92003B?style=flat-square&logo=elementor&logoColor=white)
 
 ### 📊 GitHub activity
 
